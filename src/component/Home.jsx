@@ -1,124 +1,122 @@
-import Container from 'react-bootstrap/Container';
-import Nav from 'react-bootstrap/Nav';
-import Navbar from 'react-bootstrap/Navbar';
 import "../App.css"
+import { MdOutlineSchool } from "react-icons/md";
+import { RiSchoolFill } from "react-icons/ri";
+import Project from "./Project";
+import { useState } from "react";
+import Navbar from "./Navbar";
 
 function Home() {
+
   return (
-   <>
-    <Navbar collapseOnSelect expand="lg" className="bg-body-tertiary">
-      <Container>
-        <Navbar.Brand className='text-3xl'>Vidhi Ghadiya</Navbar.Brand>
-        <Navbar.Toggle aria-controls="responsive-navbar-nav" />
-        <Navbar.Collapse id="responsive-navbar-nav">
-          <Nav className="me-auto">
-          </Nav>
-          <Nav>
-            <Nav.Link href='#abotme' className='text-xl ms-4'>about me</Nav.Link>
-            <Nav.Link className='text-xl ms-4'>project</Nav.Link>
-            <Nav.Link className='text-xl ms-4'>skills</Nav.Link>
-            <Nav.Link className='text-xl ms-4'>contact</Nav.Link>
-          </Nav>
-        </Navbar.Collapse>
-      </Container>
-    </Navbar>
+    <>
+    
+     <Navbar/>
 
-      <div className='max-w-5xl mx-auto p-4 mt-5'>
-        <div className='grid grid-cols-1 md:grid-cols-2'>
-           <div className='flex justify-center items-center gap-2'>
-           <img src="https://tse3.mm.bing.net/th/id/OIP.9gx1LHpV9_PqoXWEDM5GYwHaHa?pid=Api&P=0&h=180" alt="" style={{width:"300px"}}/>
-         </div>
-
-         <div className='flex flex-col justify-center items-center w-full gap-4 text-white text-center mt-3'>
-          <p className='text-3xl'>Hello I'm</p>
-          <p className='text-5xl'>Vidhi Ghadiya</p>
-          <p className='text-2xl'>Full Stack Developer</p>
-         </div>
+      {/* Hero Section */}
+      <section className="pt-32 max-w-5xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+        <div className="flex justify-center">
+          <img
+            src="https://tse3.mm.bing.net/th/id/OIP.9gx1LHpV9_PqoXWEDM5GYwHaHa?pid=Api&P=0&h=180"
+            alt="profile"
+            className="w-60 md:w-72 rounded-full border-4 border-teal-500 shadow-lg"
+          />
         </div>
-      </div>
 
-      <div className='text-center max-w-5xl mx-auto mt-3 p-4'>
-        <p className='text-4xl font-bold' style={{textDecoration: "underline", textUnderlineOffset: "10px"}}><a href="#aboutme">About Myself</a></p>
-
-
-        <div className='text-left md:ms-5 mt-5'>
-           <p>Hi, I'm Vidhi Ghadiya, a passionate Full Stack Developer with a unique academic background in commerce (B.Com).
-              After completing my degree, I chose to pursue my love for technology by upskilling myself through a comprehensive
-              full stack development course.I have hands-on experience with a wide range of technologies including HTML, CSS,
-              Bootstrap, Tailwind CSS, jQuery, JavaScript, React.js on the frontend, and Node.js, Express, and MongoDB on the backend. 
-              Additionally, I have knowledge of C programming, which helps strengthen my programming fundamentals.I enjoy building
-              responsive, user-friendly web applications that solve real-world problems with clean, efficient code. My goal is to 
-              work in a forward-thinking tech company where I can grow professionally, contribute meaningfully to impactful projects,
-              and continue developing innovative solutions.</p>
+        <div className="flex flex-col items-center text-center text-white gap-3">
+          <p className="text-2xl md:text-3xl">Hello I'm</p>
+          <h2 className="text-4xl md:text-5xl font-bold text-teal-400">Vidhi Ghadiya</h2>
+          <p className="text-xl md:text-2xl font-medium">Full Stack Developer</p>
+          <a
+            href="/vidhi_ghadiya.pdf"
+            download
+            className="bg-teal-500 px-5 py-2 rounded-lg mt-4 hover:bg-teal-600"
+          >
+            Download Resume
+          </a>
         </div>
-     </div>
+      </section>
 
-     <div className='text-center max-w-5xl mx-auto mt-3 p-4'>
-          <p className='text-4xl font-bold' style={{textDecoration: "underline", textUnderlineOffset: "10px"}}>Education</p>
+      {/* About Section */}
+      <section id="aboutme" className="text-center max-w-5xl mx-auto mt-12 p-6 text-white">
+        <h2 className="text-3xl md:text-4xl font-bold underline underline-offset-8">About Myself</h2>
+        <p className="text-left mt-6 leading-relaxed">
+          Hi, I'm Vidhi Ghadiya, a Full Stack Developer with a commerce background (B.Com). Passionate about technology,
+          I upskilled through a full stack development course and gained hands-on experience with HTML, CSS, Bootstrap,
+          Tailwind CSS, JavaScript, React.js, Node.js, Express, and MongoDB. I enjoy building responsive, user-friendly
+          web applications with clean and efficient code. My goal is to grow in a forward-thinking company while
+          contributing to impactful projects and innovative solutions.
+        </p>
+      </section>
 
-     </div>
+      {/* Education Section */}
+      <section className="text-center max-w-5xl mx-auto mt-12 p-6 text-white">
+        <h2 className="text-3xl md:text-4xl font-bold underline underline-offset-8">Education</h2>
 
-     <div className='text-center max-w-5xl mx-auto mt-3 p-4'>
-        <p className='text-4xl font-bold' style={{textDecoration: "underline", textUnderlineOffset: "10px"}}>Projects</p>
+        <div className="flex flex-wrap gap-6 justify-center mt-10">
+          <div className="w-80 border border-teal-500 bg-gray-800 p-5 rounded-xl shadow-md hover:scale-105 transition-transform">
+            <MdOutlineSchool className="mx-auto text-6xl text-teal-400" />
+            <h3 className="text-2xl font-semibold mt-2">School</h3>
+            <p className="mt-2">Secondary School • Gujarat Board • 2020 • 78%</p>
+            <p className="mt-2">Higher Secondary • Gujarat Board • 2020 • 87%</p>
+          </div>
 
-     </div>
+          <div className="w-80 border border-teal-500 bg-gray-800 p-5 rounded-xl shadow-md hover:scale-105 transition-transform">
+            <RiSchoolFill className="mx-auto text-6xl text-teal-400" />
+            <h3 className="text-2xl font-semibold mt-2">College</h3>
+            <p className="mt-2">Bachelor of Commerce (B.Com)</p>
+            <p>Saurashtra University • 2025</p>
+            <p>First Class with Distinction</p>
+          </div>
+        </div>
+      </section>
 
-     <div className='text-center max-w-5xl mx-auto mt-3 p-4'>
-        <p className='text-4xl font-bold' style={{textDecoration: "underline", textUnderlineOffset: "10px"}}>Skills</p>
+      <Project/>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mt-5">
-          {["HTML", "CSS", "Bootstrap", "jQuery", "JavaScript", "React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"]
+      {/* Skills */}
+      <section id="skills" className="text-center max-w-5xl mx-auto mt-12 p-6 text-white">
+        <h2 className="text-3xl md:text-4xl font-bold underline underline-offset-8">Skills</h2>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 mt-6">
+          {["HTML","CSS","C Programming","Bootstrap","jQuery","JavaScript","React.js","Tailwind CSS","Node.js","Express.js","MongoDB"]
             .map((skill) => (
-              <span key={skill} className="bg-[rgb(9,184,172)] text-white px-2 py-2 rounded-lg">
+              <span key={skill} className="bg-teal-500 text-white px-3 py-2 rounded-lg shadow text-sm md:text-base">
                 {skill}
               </span>
-          ))}
+            ))}
         </div>
-     </div>
+      </section>
 
-     {/* <div className='text-center max-w-5xl mx-auto mt-3 p-4'>
-        <p className='text-4xl font-bold' style={{textDecoration: "underline", textUnderlineOffset: "10px"}}>Contact</p>
+      {/* Certification */}
+      <section className="text-center max-w-5xl mx-auto mt-12 p-6 text-white">
+        <h2 className="text-3xl md:text-4xl font-bold underline underline-offset-8">Certification</h2>
+        <div className="flex flex-col md:flex-row justify-center items-center gap-8 mt-10">
+          <div className="text-center">
+            <img src="/image/certificate1.png" alt="Certificate 1" className="w-80 md:w-96 rounded-lg shadow-md" />
+            <div className="mt-3">
+              <a href="/image/certificate1.png" target="_blank" className="px-4 py-2 bg-teal-500 text-white rounded-md">View</a>
+            </div>
+          </div>
+          <div className="text-center">
+            <img src="/image/certificate2.png" alt="Certificate 2" className="w-80 md:w-96 rounded-lg shadow-md" />
+            <div className="mt-3">
+              <a href="/image/certificate2.png" target="_blank" className="px-4 py-2 bg-teal-500 text-white rounded-md">View</a>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <input type="text" placeholder='enter your name'/>
-        <input type="text" placeholder='enter your email'/>
-        <input type="text" placeholder='your message'/>
-
-     </div> */}
-
-     <div className="text-center max-w-5xl mx-auto mt-8 p-6">
- 
-  <p className="text-4xl font-bold underline underline-offset-8 mb-8">
-    Contact
-  </p>
-  <form className="flex flex-col gap-4 max-w-md mx-auto">
-    <input
-      type="text"
-      placeholder="Enter your name"
-      className="p-3 w-full border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
-    />
-    <input
-      type="email"
-      placeholder="Enter your email"
-      className="p-3 w-full border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
-    />
-    <textarea
-      placeholder="Your message"
-      rows="2"
-      className="p-3 w-full border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
-    ></textarea>
-    <button
-      type="submit"
-      className="bg-[rgb(6,133,124)] text-white py-3 px-6 rounded-lg hover:bg-teal-700 transition duration-300"
-    >
-      Send Message
-    </button>
-  </form>
-</div>
-
-   </>
-
-
-
+      {/* Contact */}
+      <section id="contact" className="text-center max-w-5xl mx-auto mt-12 p-6 text-white">
+        <h2 className="text-3xl md:text-4xl font-bold underline underline-offset-8">Contact Me</h2>
+        <form className="flex flex-col gap-4 mt-6 text-black">
+          <input type="text" placeholder="Enter your name" className="w-full py-2 px-3 rounded-lg" />
+          <input type="email" placeholder="Enter your email" className="w-full py-2 px-3 rounded-lg" />
+          <textarea placeholder="Enter your message" className="w-full py-2 px-3 rounded-lg"></textarea>
+          <button type="submit" className="bg-teal-500 text-white py-2 rounded-lg hover:bg-teal-600">
+            Submit
+          </button>
+        </form>
+      </section>
+    </>
   );
 }
 
