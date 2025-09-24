@@ -4,6 +4,7 @@ import { RiSchoolFill } from "react-icons/ri";
 import Project from "./Project";
 import { useState } from "react";
 import Navbar from "./Navbar";
+import Photo from "../Images/image.png"
 
 function Home() {
 
@@ -15,12 +16,10 @@ function Home() {
       {/* Hero Section */}
       <section className="pt-32 max-w-5xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
         <div className="flex justify-center">
-          <img
-            src="https://tse3.mm.bing.net/th/id/OIP.9gx1LHpV9_PqoXWEDM5GYwHaHa?pid=Api&P=0&h=180"
-            alt="profile"
-            className="w-60 md:w-72 rounded-full border-4 border-teal-500 shadow-lg"
-          />
+          <img src={Photo} alt="profile" className="w-60 h-60 md:w-72 md:h-72 rounded-full border-4 border-teal-500 shadow-lg object-cover"/>
         </div>
+          
+       
 
         <div className="flex flex-col items-center text-center text-white gap-3">
           <p className="text-2xl md:text-3xl">Hello I'm</p>
@@ -34,7 +33,8 @@ function Home() {
             Download Resume
           </a>
         </div>
-      </section>
+      </section> 
+      
 
       {/* About Section */}
       <section id="aboutme" className="text-center max-w-5xl mx-auto mt-12 p-6 text-white">
